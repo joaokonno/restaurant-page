@@ -1,7 +1,7 @@
 import {greeting} from "./greeting.js";
 import "./styles.css";
-import loadPage from './pageLoad.js';
+import home from './home.js';
 
-loadPage();
+home();
 
 console.log(greeting);

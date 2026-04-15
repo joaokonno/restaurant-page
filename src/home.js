@@ -1,4 +1,4 @@
-function loadPage(){
+function home(){
     const content = document.getElementById('content');
 
     const h1 = document.createElement('h1');
@@ -22,5 +22,5 @@ function loadPage(){
     content.append(ul);
 }
 
-export default loadPage
+export default home
 
